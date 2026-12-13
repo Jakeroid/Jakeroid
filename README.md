@@ -1,7 +1,11 @@
 ⋅ Senior Data Engineer
+
 ⋅ Dad
+
 ⋅ Obsessed with Efficiency
+
 ⋅ Mastering AI Agents & Automation
+
 ⋅ Sharing What Actually Works
 
 Follow my journey on [X / Twitter](https://twitter.com/Jakeroid)
