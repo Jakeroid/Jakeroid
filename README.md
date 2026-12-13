@@ -1,15 +1,8 @@
-⋅ Data Engineer 
-
-⋅ Perfecting Python & SQL 
-
-⋅ Mastering Vim 
-
-⋅ Obsessed with Efficiency 
-
-⋅ Using AI to Get Things Done 
-
-⋅ Building Wealth Doing What I Love
-
+⋅ Senior Data Engineer
+⋅ Dad
+⋅ Obsessed with Efficiency
+⋅ Mastering AI Agents & Automation
+⋅ Sharing What Actually Works
 
 Follow my journey on [X / Twitter](https://twitter.com/Jakeroid)
 
@@ -18,6 +11,7 @@ Follow my journey on [Threads](https://www.threads.net/@jakeroid_dev)
 Follow my journey on [BlueSky](https://bsky.app/profile/jakeroid.bsky.social)
 
 Contact me on [LinkedIn](https://www.linkedin.com/in/ivan-karabadzhak-42712113b/) or [Upwork](https://www.upwork.com/freelancers/ivank6)
+
 <!--
 **Jakeroid/Jakeroid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
